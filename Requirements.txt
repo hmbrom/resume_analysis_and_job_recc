@@ -1,0 +1,7 @@
+json
+spacy
+pymupdf
+re
+pandas
+numpy
+sentence_transformers
